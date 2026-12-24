@@ -1,0 +1,15 @@
+{
+  "name": "roshi-discord-mcp",
+  "owner": {
+    "name": "RIAEvangelist (Roshi)",
+    "url": "https://github.com/RIAEvangelist"
+  },
+  "plugins": [
+    {
+      "name": "roshi-discord-mcp",
+      "source": ".",
+      "description": "100% local-first Discord MCP (TWiN's Bridge Web, Bot/OAuth2 API, Webhooks & GDPR Importer).",
+      "version": "0.1.0"
+    }
+  ]
+}

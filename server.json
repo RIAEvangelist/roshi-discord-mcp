@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.RIAEvangelist/roshi-discord-mcp",
+  "description": "Local Discord MCP (TWiN's Bridge Web, Bot/OAuth2 API, Webhooks & GDPR Importer) with SHA-256 FTS5 vault.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/RIAEvangelist/roshi-discord-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "roshi-discord-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "roshi-discord-mcp",
+  "version": "0.1.0",
+  "description": "100% local-first Discord MCP (TWiN's Bridge Web, Bot/OAuth2 API, Webhooks & Offline GDPR Importer).",
+  "author": {
+    "name": "RIAEvangelist (Roshi)",
+    "url": "https://github.com/RIAEvangelist"
+  },
+  "homepage": "https://riaevangelist.github.io/roshi-discord-mcp/",
+  "repository": "https://github.com/RIAEvangelist/roshi-discord-mcp",
+  "license": "MIT",
+  "mcpServers": "./mcp.json"
+}

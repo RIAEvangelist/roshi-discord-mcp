@@ -1,0 +1,30 @@
+{
+  "name": "roshi-discord-mcp",
+  "displayName": "Roshi's Discord MCP",
+  "version": "0.1.0",
+  "description": "100% local-first Discord MCP (TWiN's Bridge Web, Bot/OAuth2 REST API, Webhooks & Offline GDPR ZIP/JSON/CSV Importer) with servers, channels, threads, forum posts, DMs, SHA-256 FTS5 vault, and dry-run-safe Studio dashboard.",
+  "author": {
+    "name": "RIAEvangelist (Roshi)",
+    "url": "https://github.com/RIAEvangelist"
+  },
+  "homepage": "https://riaevangelist.github.io/roshi-discord-mcp/",
+  "repository": "https://github.com/RIAEvangelist/roshi-discord-mcp",
+  "logo": "assets/logo.png",
+  "daemon": {
+    "port": 8823,
+    "hostname": "roshi.discord.local",
+    "health_path": "/api/v1/health",
+    "args": [
+      "-m",
+      "discord_mcp.cli",
+      "hosting",
+      "start"
+    ]
+  },
+  "suggestedPrompts": [
+    "Connect Discord Web via TWiN's Bridge and check my Discord MCP status",
+    "Import my Discord GDPR data package ZIP into my local FTS5 vault and search for past messages",
+    "Stage a dry-run preview of a Discord Forum post or webhook message before sending",
+    "Open Roshi's Discord Studio dashboard at https://roshi.discord.local/ and browse my servers, threads, and DMs"
+  ]
+}

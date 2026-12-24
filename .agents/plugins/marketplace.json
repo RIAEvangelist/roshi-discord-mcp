@@ -1,0 +1,11 @@
+{
+  "name": "roshi-discord-mcp",
+  "plugins": [
+    {
+      "name": "roshi-discord-mcp",
+      "version": "0.1.0",
+      "description": "100% local-first Discord MCP (TWiN's Bridge Web, Bot/OAuth2 REST API, Webhooks & GDPR Importer).",
+      "source": "."
+    }
+  ]
+}

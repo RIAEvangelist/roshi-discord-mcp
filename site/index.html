@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Roshi's Discord MCP — 100% Local-First Discord MCP</title>
+<link rel="icon" type="image/png" href="assets/logo.png" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<nav class="nav">
+  <a class="nav-brand" href="index.html"><img src="assets/logo.png" alt="Logo" />Roshi's Discord MCP</a>
+  <div class="nav-links">
+    <a class="active" href="index.html">Overview</a>
+    <a href="modes.html">Connection Modes</a>
+    <a href="tools.html">MCP Tools &amp; CLI</a>
+    <a href="security.html">Privacy &amp; Safety</a>
+    <a href="https://github.com/RIAEvangelist/roshi-discord-mcp">GitHub Repo ↗</a>
+  </div>
+</nav>
+<main class="wrap">
+  <img class="hero-img" src="assets/roshi-discord-mcp-header.png" alt="Roshi's Discord MCP Banner" />
+  <div class="notice">
+    <strong>100% Local-First Architecture:</strong> Roshi's Discord MCP runs entirely on your own computer, device, or private server — never as a cloud SaaS. Built with first-class support for <strong>Hermes, OpenClaw, Antigravity, Claude Code, Codex, VS Code / Copilot</strong>, and standalone CLI scripts.
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h3>Hybrid Discord Engine</h3>
+      <p>Combine <strong>TWiN's Bridge MV3</strong> live Discord Web sessions, encrypted <strong>Bot &amp; OAuth2 REST v10 APIs</strong>, <strong>Webhooks</strong>, and offline <strong>GDPR ZIP/JSON/CSV</strong> imports.</p>
+      <a href="modes.html">Explore modes →</a>
+    </div>
+    <div class="card">
+      <h3>Servers, Forums, Threads &amp; DMs</h3>
+      <p>Browse guilds, text channels, active threads, tagged forum posts, DMs, attachments, and reactions inside one SHA-256 SQLite FTS5 archive.</p>
+      <a href="tools.html">View tools &amp; CLI →</a>
+    </div>
+    <div class="card">
+      <h3>Dry-Run-Safe Outbound</h3>
+      <p>Every outbound message, forum post, webhook, reaction, or edit defaults strictly to a <strong>dry-run preview</strong>, guarded by a CLI-lockable privacy policy.</p>
+      <a href="security.html">Review guardrails →</a>
+    </div>
+    <div class="card">
+      <h3>Roshi's Discord Studio</h3>
+      <p>Native chromeless desktop app on <code>https://roshi.discord.local/</code> (port 8823, <code>auto_start=False</code>) with collapsible rails, Theater &amp; Fullscreen modes, and opt-in LAN QR sharing.</p>
+      <a href="tools.html">See Studio &amp; CLI →</a>
+    </div>
+  </div>
+  <h2>Quick Install</h2>
+  <pre>git clone https://github.com/RIAEvangelist/roshi-discord-mcp.git
+cd roshi-discord-mcp
+pip install -e .
+roshi-discord-cli doctor</pre>
+</main>
+<footer>
+  <a href="https://github.com/RIAEvangelist/roshi-discord-mcp">GitHub</a> ·
+  <a href="https://pypi.org/project/roshi-discord-mcp/">PyPI</a> ·
+  <a href="https://glama.ai/mcp/servers/@RIAEvangelist/roshi-discord-mcp">Glama</a> ·
+  <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.RIAEvangelist/roshi-discord-mcp">Official MCP Registry</a> ·
+  MIT License · Runs 100% locally on hardware you control.
+</footer>
+</body>
+</html>

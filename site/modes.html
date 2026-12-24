@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Connection Modes — Roshi's Discord MCP</title>
+<link rel="icon" type="image/png" href="assets/logo.png" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<nav class="nav">
+  <a class="nav-brand" href="index.html"><img src="assets/logo.png" alt="Logo" />Roshi's Discord MCP</a>
+  <div class="nav-links">
+    <a href="index.html">Overview</a>
+    <a class="active" href="modes.html">Connection Modes</a>
+    <a href="tools.html">MCP Tools &amp; CLI</a>
+    <a href="security.html">Privacy &amp; Safety</a>
+    <a href="https://github.com/RIAEvangelist/roshi-discord-mcp">GitHub Repo ↗</a>
+  </div>
+</nav>
+<main class="wrap">
+  <h1>Hybrid Discord Connection Modes</h1>
+  <div class="grid">
+    <div class="card">
+      <h3>1. TWiN's Bridge MV3 (Discord Web)</h3>
+      <p>Connects cleanly to your signed-in Chrome/Edge Discord Web session (`https://discord.com/app`) with zero CDP remote-debugging banners, extracting servers, channels, DMs, and media attachments.</p>
+    </div>
+    <div class="card">
+      <h3>2. Official Bot &amp; OAuth2 REST v10 API</h3>
+      <p>Encrypts Bot or OAuth2 Bearer tokens locally via Windows DPAPI / `0600` PBKDF2-HMAC-SHA256 to sync guilds, channels, active threads, forum posts, embeds, and reactions.</p>
+    </div>
+    <div class="card">
+      <h3>3. Encrypted Webhooks</h3>
+      <p>Register Discord Webhook URLs safely in `state/tokens/` so secret webhook tokens never appear in vault tables, logs, or API errors, and stage dry-run previews before posting.</p>
+    </div>
+    <div class="card">
+      <h3>4. Offline GDPR Package Importer</h3>
+      <p>Drop any Discord "Request all of my Data" `.zip` archive or extracted folder to import servers, channels, DMs, and messages (both `messages.json` and `messages.csv`) into SQLite FTS5.</p>
+    </div>
+  </div>
+</main>
+<footer><a href="https://github.com/RIAEvangelist/roshi-discord-mcp">GitHub Repository</a> · Runs 100% locally.</footer>
+</body>
+</html>
