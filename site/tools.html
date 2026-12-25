@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -8,35 +8,50 @@
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-<nav class="nav">
-  <a class="nav-brand" href="index.html"><img src="assets/logo.png" alt="Logo" />Roshi's Discord MCP</a>
-  <div class="nav-links">
-    <a href="index.html">Overview</a>
-    <a href="modes.html">Connection Modes</a>
-    <a class="active" href="tools.html">MCP Tools &amp; CLI</a>
-    <a href="security.html">Privacy &amp; Safety</a>
-    <a href="https://github.com/RIAEvangelist/roshi-discord-mcp">GitHub Repo ↗</a>
+<a class="skip-link" href="#main-content" data-i18n="skip_to_content">Skip to main content</a>
+<header class="nav" role="banner">
+  <div class="nav-inner">
+    <a class="nav-brand" href="index.html"><img src="assets/logo.png" alt="Roshi's Discord MCP logo" /><span>Roshi's Discord MCP</span></a>
+    <div class="nav-actions">
+      <label for="site-lang-select" class="sr-only" data-i18n="lang_label">Language</label>
+      <select id="site-lang-select" class="lang-select" aria-label="Select language">
+        <option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="zh">中文</option><option value="ar">العربية</option><option value="pt">Português</option><option value="hi">हिन्दी</option>
+      </select>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation menu">☰</button>
+    </div>
+    <nav id="nav-links" class="nav-links" aria-label="Primary">
+      <a href="index.html" data-i18n="nav_overview">Overview</a>
+      <a href="modes.html" data-i18n="nav_modes">Connection Modes</a>
+      <a class="active" aria-current="page" href="tools.html" data-i18n="nav_tools">MCP Tools &amp; CLI</a>
+      <a href="security.html" data-i18n="nav_security">Privacy &amp; Safety</a>
+      <a href="https://github.com/RIAEvangelist/roshi-discord-mcp">GitHub Repo ↗</a>
+    </nav>
   </div>
-</nav>
-<main class="wrap">
-  <h1>MCP Tools &amp; Standalone CLI Reference</h1>
-  <table>
-    <thead><tr><th>Tool</th><th>Purpose</th></tr></thead>
-    <tbody>
-      <tr><td><code>discord_doctor</code></td><td>Vault stats, TWiN's Bridge status, privacy policy &amp; Roshi ecosystem diagnostics</td></tr>
-      <tr><td><code>connect_discord_browser</code></td><td>Connect Discord Web via TWiN's Bridge MV3 with zero CDP prompts</td></tr>
-      <tr><td><code>store_discord_api_credentials</code> / <code>verify_discord_api_account</code></td><td>Encrypt &amp; verify Bot or OAuth2 Bearer tokens via REST v10</td></tr>
-      <tr><td><code>register_discord_webhook</code> / <code>send_discord_webhook</code></td><td>Store encrypted Webhook URLs and deliver dry-run-gated webhook payloads</td></tr>
-      <tr><td><code>sync_discord</code></td><td>Sync guilds, channels, threads, forum posts &amp; messages via Web or API</td></tr>
-      <tr><td><code>list_guilds</code> / <code>list_channels</code> / <code>get_channel_messages</code></td><td>Browse servers, channels, DMs, threads &amp; forum posts</td></tr>
-      <tr><td><code>search_discord_vault</code></td><td>SQLite FTS5 full-text search with ignore-list filtering &amp; redaction</td></tr>
-      <tr><td><code>send_discord_message</code> / <code>create_forum_post_or_thread</code> / <code>manage_reaction</code></td><td>Dry-run-gated outbound messages, forum posts, threads &amp; reactions</td></tr>
-      <tr><td><code>import_discord_gdpr_package</code> / <code>export_discord_archive</code></td><td>Ingest Discord GDPR ZIP/JSON/CSV packages or export SHA-256 verified bundles</td></tr>
-      <tr><td><code>manage_watch_rules</code> / <code>manage_privacy_policy</code></td><td>Keyword/author watch rules &amp; local safety policy</td></tr>
-      <tr><td><code>manage_hosting</code> / <code>open_dashboard</code></td><td>Local-Only / opt-in LAN QR hosting and native Studio app on <code>https://roshi.discord.local/</code></td></tr>
-    </tbody>
-  </table>
+</header>
+<main id="main-content" class="wrap" tabindex="-1">
+  <div id="site-live-status" class="sr-only" role="status" aria-live="polite"></div>
+  <h1 id="tools-heading" data-i18n="tools_title">MCP Tools &amp; Standalone CLI Reference</h1>
+  <div class="table-wrap" role="region" aria-labelledby="tools-heading" tabindex="0">
+    <table>
+      <caption class="sr-only">Roshi's Discord MCP tools and CLI functions</caption>
+      <thead><tr><th scope="col">Tool</th><th scope="col">Purpose</th></tr></thead>
+      <tbody>
+        <tr><td><code>discord_doctor</code></td><td>Vault stats, TWiN's Bridge status, privacy policy &amp; Roshi ecosystem diagnostics</td></tr>
+        <tr><td><code>connect_discord_browser</code></td><td>Connect Discord Web via TWiN's Bridge MV3 with zero CDP prompts</td></tr>
+        <tr><td><code>store_discord_api_credentials</code> / <code>verify_discord_api_account</code></td><td>Encrypt &amp; verify Bot or OAuth2 Bearer tokens via REST v10</td></tr>
+        <tr><td><code>register_discord_webhook</code> / <code>send_discord_webhook</code></td><td>Store encrypted Webhook URLs and deliver dry-run-gated webhook payloads</td></tr>
+        <tr><td><code>sync_discord</code></td><td>Sync guilds, channels, threads, forum posts &amp; messages via Web or API</td></tr>
+        <tr><td><code>list_guilds</code> / <code>list_channels</code> / <code>get_channel_messages</code></td><td>Browse servers, channels, DMs, threads &amp; forum posts</td></tr>
+        <tr><td><code>search_discord_vault</code></td><td>SQLite FTS5 full-text search with ignore-list filtering &amp; redaction</td></tr>
+        <tr><td><code>send_discord_message</code> / <code>create_forum_post_or_thread</code> / <code>manage_reaction</code></td><td>Dry-run-gated outbound messages, forum posts, threads &amp; reactions</td></tr>
+        <tr><td><code>import_discord_gdpr_package</code> / <code>export_discord_archive</code></td><td>Ingest Discord GDPR ZIP/JSON/CSV packages or export SHA-256 verified bundles</td></tr>
+        <tr><td><code>manage_watch_rules</code> / <code>manage_privacy_policy</code></td><td>Keyword/author watch rules &amp; local safety policy</td></tr>
+        <tr><td><code>manage_hosting</code> / <code>open_dashboard</code></td><td>Local-Only / opt-in LAN QR hosting and native Studio app on <code>https://roshi.discord.local/</code></td></tr>
+      </tbody>
+    </table>
+  </div>
 </main>
-<footer><a href="https://github.com/RIAEvangelist/roshi-discord-mcp">GitHub Repository</a> · Runs 100% locally.</footer>
+<footer role="contentinfo"><a href="https://github.com/RIAEvangelist/roshi-discord-mcp">GitHub Repository</a> · Runs 100% locally.</footer>
+<script src="i18n.js" defer></script>
 </body>
 </html>

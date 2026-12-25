@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -8,37 +8,49 @@
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-<nav class="nav">
-  <a class="nav-brand" href="index.html"><img src="assets/logo.png" alt="Logo" />Roshi's Discord MCP</a>
-  <div class="nav-links">
-    <a href="index.html">Overview</a>
-    <a class="active" href="modes.html">Connection Modes</a>
-    <a href="tools.html">MCP Tools &amp; CLI</a>
-    <a href="security.html">Privacy &amp; Safety</a>
-    <a href="https://github.com/RIAEvangelist/roshi-discord-mcp">GitHub Repo ↗</a>
+<a class="skip-link" href="#main-content" data-i18n="skip_to_content">Skip to main content</a>
+<header class="nav" role="banner">
+  <div class="nav-inner">
+    <a class="nav-brand" href="index.html"><img src="assets/logo.png" alt="Roshi's Discord MCP logo" /><span>Roshi's Discord MCP</span></a>
+    <div class="nav-actions">
+      <label for="site-lang-select" class="sr-only" data-i18n="lang_label">Language</label>
+      <select id="site-lang-select" class="lang-select" aria-label="Select language">
+        <option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="zh">中文</option><option value="ar">العربية</option><option value="pt">Português</option><option value="hi">हिन्दी</option>
+      </select>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation menu">☰</button>
+    </div>
+    <nav id="nav-links" class="nav-links" aria-label="Primary">
+      <a href="index.html" data-i18n="nav_overview">Overview</a>
+      <a class="active" aria-current="page" href="modes.html" data-i18n="nav_modes">Connection Modes</a>
+      <a href="tools.html" data-i18n="nav_tools">MCP Tools &amp; CLI</a>
+      <a href="security.html" data-i18n="nav_security">Privacy &amp; Safety</a>
+      <a href="https://github.com/RIAEvangelist/roshi-discord-mcp">GitHub Repo ↗</a>
+    </nav>
   </div>
-</nav>
-<main class="wrap">
-  <h1>Hybrid Discord Connection Modes</h1>
+</header>
+<main id="main-content" class="wrap" tabindex="-1">
+  <div id="site-live-status" class="sr-only" role="status" aria-live="polite"></div>
+  <h1 data-i18n="modes_title">Hybrid Discord Connection Modes</h1>
   <div class="grid">
     <div class="card">
-      <h3>1. TWiN's Bridge MV3 (Discord Web)</h3>
-      <p>Connects cleanly to your signed-in Chrome/Edge Discord Web session (`https://discord.com/app`) with zero CDP remote-debugging banners, extracting servers, channels, DMs, and media attachments.</p>
+      <h2>1. TWiN's Bridge MV3 (Discord Web)</h2>
+      <p>Connects cleanly to your signed-in Chrome/Edge Discord Web session (<code>https://discord.com/app</code>) with zero CDP remote-debugging banners, extracting servers, channels, DMs, and media attachments.</p>
     </div>
     <div class="card">
-      <h3>2. Official Bot &amp; OAuth2 REST v10 API</h3>
-      <p>Encrypts Bot or OAuth2 Bearer tokens locally via Windows DPAPI / `0600` PBKDF2-HMAC-SHA256 to sync guilds, channels, active threads, forum posts, embeds, and reactions.</p>
+      <h2>2. Official Bot &amp; OAuth2 REST v10 API</h2>
+      <p>Encrypts Bot or OAuth2 Bearer tokens locally via Windows DPAPI / <code>0600</code> PBKDF2-HMAC-SHA256 to sync guilds, channels, active threads, forum posts, embeds, and reactions.</p>
     </div>
     <div class="card">
-      <h3>3. Encrypted Webhooks</h3>
-      <p>Register Discord Webhook URLs safely in `state/tokens/` so secret webhook tokens never appear in vault tables, logs, or API errors, and stage dry-run previews before posting.</p>
+      <h2>3. Encrypted Webhooks</h2>
+      <p>Register Discord Webhook URLs safely in <code>state/tokens/</code> so secret webhook tokens never appear in vault tables, logs, or API errors, and stage dry-run previews before posting.</p>
     </div>
     <div class="card">
-      <h3>4. Offline GDPR Package Importer</h3>
-      <p>Drop any Discord "Request all of my Data" `.zip` archive or extracted folder to import servers, channels, DMs, and messages (both `messages.json` and `messages.csv`) into SQLite FTS5.</p>
+      <h2>4. Offline GDPR Package Importer</h2>
+      <p>Drop any Discord "Request all of my Data" <code>.zip</code> archive or extracted folder to import servers, channels, DMs, and messages (both <code>messages.json</code> and <code>messages.csv</code>) into SQLite FTS5.</p>
     </div>
   </div>
 </main>
-<footer><a href="https://github.com/RIAEvangelist/roshi-discord-mcp">GitHub Repository</a> · Runs 100% locally.</footer>
+<footer role="contentinfo"><a href="https://github.com/RIAEvangelist/roshi-discord-mcp">GitHub Repository</a> · Runs 100% locally.</footer>
+<script src="i18n.js" defer></script>
 </body>
 </html>
